@@ -159,4 +159,14 @@ Programmatically built and validated Simulink implementation (`thermal_pid_model
 - **Lumped Thermal Model**: Assumes uniform spatial temperature distribution (valid for small chambers with high thermal conductivity, but would require 2D/3D FEM for complex geometry).
 - **Linear Convection Analogy**: Radiative heat transfer ($\propto T^4$) is linearized into equivalent $R_{th}$ over the operating range ($25^\circ\text{C} - 85^\circ\text{C}$).
 - **Future Improvements**: Implementation of auto-tuning algorithms (relay feedback / Ziegler-Nichols), multi-zone MIMO thermal control, and embedded C code generation using Simulink Coder for STM32 deployment.
-SS
+## Author
+
+**Samarpan Acharya**
+
+B.Tech, Electronics and Communication Engineering
+
+National Institute of Technology Rourkela
+
+## License
+
+This project is licensed under the **MIT License**.
