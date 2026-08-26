@@ -1,0 +1,5 @@
+Scenario,RiseTime_s,SettlingTime_s,Overshoot_pct,SteadyStateError_degC,MaxTemp_degC,TimeToAlarm_s,TimeToShutdown_s
+Normal Tracking,22.800,35.100,1.689,0.1208,60.591,NaN,NaN
+Setpoint Change,70.300,131.400,2.813,0.7193,71.266,NaN,NaN
+Disturbance Rejection,22.800,NaN,1.668,0.8453,60.584,NaN,NaN
+Overtemperature Shutdown,22.800,NaN,181.232,60.9562,123.431,57.300,70.700
